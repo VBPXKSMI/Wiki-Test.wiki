@@ -1,19 +1,24 @@
-Welcome to the Open CYOAI Project Wiki!
+# <img width="30" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png"> Welcome to the Open CYOAI Project Wiki! <img width="30" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png">
  
-Here you will find most info regarding AI Dungeon 2 mods, how it functions, how to play, the different versions that exists, etc.
- 
-Everything was made and based off the experiences and posts of countless different Anons from 4chan.
+Here you will find most info regarding AI Dungeon, how to play it, how it functions, the different versions that exists, etc.
+
+This page has 2 tables of contents:
+* The [first one](https://github.com/VBPXKSMI/Wiki-Test/wiki/Home/#introductory-contents) is intended for the newcomers to the game, and to get started.
+* The second one is intended for the more experienced players, containing a more detailed list of the most useful pages in the Wiki.
+
+Everything in the Wiki was made and based off the experiences and posts of countless different Anons from 4chan.
 
 ================================================================
 
-<img width="133" img height="133" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png"> 
 
 
 
-
-
-
-
+## Introductory Contents
+| About the game | Technical terms | How to play | Game commands | Glossary of terms |
+| :---: | :---: | :---: | :---: | :---: |
+| <img width="64" src="https://user-images.githubusercontent.com/58800629/72296082-93dc2200-3637-11ea-8b78-aee4cc8d96cc.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72292610-7c4d6b00-3630-11ea-8101-bc890ebbdb6a.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72286454-f0cddd00-3623-11ea-9d1a-96f698ca423b.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72295111-a7868900-3635-11ea-81e8-7e025954c75f.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72295305-1368f180-3636-11ea-8490-a12ea1a548b3.png"> |
+| [Basic info]() | [Not so basic info]() | [Play!]() | [Commands]() | [Glossary]() |
+| Introduction to AI Dungeon,<br>what it is and what it does | How the AI works<br>behind the scenes | The where and how to<br>play the game and<br>its various versions | A list of the game<br>commands and a<br>sum-up of their functions | A glossary of terms<br>commonly used in the<br>Wiki and in the threads |
 
 
 >**DISCLAIMER**
