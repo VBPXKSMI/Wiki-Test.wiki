@@ -8,7 +8,7 @@ This page has 2 tables of contents:
 
 Everything in the Wiki was made and based off the experiences and posts of countless different Anons from 4chan.
 
-================================================================
+***
 
 ## Introductory Contents
 | About the game | Technical terms | How to play | Game commands | Glossary of terms |
