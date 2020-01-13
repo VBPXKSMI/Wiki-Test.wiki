@@ -4,7 +4,9 @@ Here you will find most info regarding AI Dungeon, how to play it, how it functi
 
 This page has 2 tables of contents:
 * The [first one](https://github.com/VBPXKSMI/Wiki-Test/wiki#introductory-contents) is intended for the newcomers to the game, and to get started.
-* The second one is intended for the more experienced players, containing a more detailed list of the most useful pages in the Wiki.
+* The [second one]() is intended for the more experienced players, containing a more detailed list of the most useful pages in the Wiki.
+
+  * **Protip**: The sidebar is your friend, it contains the most useful pages in the same manner as the second table of contents.<br> Use it to navigate through the Wiki with ease.
 
 Everything in the Wiki was made and based off the experiences and posts of countless different Anons from 4chan.
 
