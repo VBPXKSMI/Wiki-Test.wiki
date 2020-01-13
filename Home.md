@@ -6,6 +6,16 @@ Everything was made and based off the experiences and posts of countless differe
 
 ================================================================
 
+<img width="133" img height="133" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png"> 
+
+
+
+
+
+
+
+
+
 >**DISCLAIMER**
 >
 >The pages contained in this Wiki may contain language and material that could be considered offensive/obscene/upsetting/insulting/disturbing to some people.
