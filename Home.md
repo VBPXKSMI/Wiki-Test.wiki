@@ -10,15 +10,12 @@ Everything in the Wiki was made and based off the experiences and posts of count
 
 ================================================================
 
-
-
-
 ## Introductory Contents
 | About the game | Technical terms | How to play | Game commands | Glossary of terms |
 | :---: | :---: | :---: | :---: | :---: |
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72296082-93dc2200-3637-11ea-8b78-aee4cc8d96cc.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72292610-7c4d6b00-3630-11ea-8101-bc890ebbdb6a.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72286454-f0cddd00-3623-11ea-9d1a-96f698ca423b.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72295111-a7868900-3635-11ea-81e8-7e025954c75f.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72295305-1368f180-3636-11ea-8490-a12ea1a548b3.png"> |
 | [Basic info]() | [Not so basic info]() | [Play!]() | [Commands]() | [Glossary]() |
-| Introduction to AI Dungeon,<br>what it is and what it does | How the AI works<br>behind the scenes | The where and how to<br>play the game and<br>its various versions | A list of the game<br>commands and a<br>sum-up of their functions | A glossary of terms<br>commonly used in the<br>Wiki and in the threads |
+| Introduction to AI Dungeon, what it is and what it does | How the AI works<br>behind the scenes | The where and how to<br>play the game and<br>its various versions | A list of the game<br>commands and a<br>sum-up of their functions | A glossary of terms<br>commonly used in the<br>Wiki and in the threads |
 
 
 >**DISCLAIMER**
