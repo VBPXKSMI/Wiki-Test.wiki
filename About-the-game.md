@@ -1,6 +1,6 @@
-#
+## Basic info
 >#### What is this place? Where am I?
->You are inside the AI Dungeon 2 wiki, more specifically the "Starting Page and Basic Info" page that will give you an overview of the game and its versions.
+>You are inside the AI Dungeon 2 Wiki, more specifically the "About the game" page that will give you an overview of the game.
  
 ***
  
@@ -67,4 +67,4 @@
 
 >#### I might take a look at it, but you sure you are not only going to throw me a bunch of info for the entire page, right? I want to play the game now that I'm hooked, you know?
 >Rest assured, the info is only there for your own good and also to avoid unnecessary questions later on in the threads.<br>
->And of course, the how and where to play will be discussed in one of the sections below.
+>And of course, the how and where to play will be discussed in one of the following sections.
