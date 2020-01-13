@@ -20,9 +20,9 @@
 * [How to save your AI from becoming retarded](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded)
 
 **Extra features**
-* [Easy guide on how to fully screencap your stories](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
 * [How to make the Colab version look nice on mobile](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile)
 * [Customize the game render in Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Customize-the-game-render-in-Colab)
+* [Easy guide on how to fully screencap your stories](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
 * [How to make the AI display images related to the text](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-AI-display-images-related-to-the-text)
 * [Drawfag OC](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Drawfag-OC)
 * [View publicly saved stories in the Google Cloud](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/View-publicly-saved-stories-in-the-Google-Cloud)
