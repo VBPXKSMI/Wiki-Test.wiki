@@ -1,3 +1,5 @@
+# <img width="30" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png"> Open CYOAI Project <img width="30" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png">
+
 [Home](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki)
 * [(FAQ) Frequently Asked Questions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(FAQ)-Frequently-Asked-Questions)
 * [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
