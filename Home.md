@@ -17,17 +17,6 @@ Everything in the Wiki was made and based off the experiences and posts of count
 | [Basic info]() | [Not so basic info]() | [Play!]() | [Commands]() | [Glossary]() |
 | Introduction to AI Dungeon, what it is and what it does | How the AI works behind the scenes | The where and how to play the game and its various versions | A list of the game commands and a sum-up of their functions | A glossary of terms commonly used in the Wiki and in the threads |
 
-
->**DISCLAIMER**
->
->The pages contained in this Wiki may contain language and material that could be considered offensive/obscene/upsetting/insulting/disturbing to some people.
->
->The strong language used is not meant to insult or denigrate any particular person or group that may read the Wiki, nor are any references used to call out the reader meant to denigrate the related groups that are referenced. All language and interaction between the writer and the reader is meant as simply friendly banter, as well as to mock the lack of attention span or knowledge of the readers to push them to learn for themselves instead of being mocked constantly.
->
->The views and opinions expressed in this Wiki don't necessarily represent or reflect the views and opinions of those who own, maintain and contribute to this project, and are only relevant and/or meaningful in the context they are said as well as to serve the purpose reflected before/above.
->
->We are not responsible for the use or misuse of the content of this Wiki by the readers, who should use and read it at their own risk and be aware of the kind of content that may contained here.
- 
 ================================================================
 
                                          Very brief summary
@@ -275,3 +264,13 @@ The following are expandable tabs where the info is "hidden", **click on them an
 </details>
 
 ================================================================
+
+>**DISCLAIMER**
+>
+>The pages contained in this Wiki may contain language and material that could be considered offensive/obscene/upsetting/insulting/disturbing to some people.
+>
+>The strong language used is not meant to insult or denigrate any particular person or group that may read the Wiki, nor are any references used to call out the reader meant to denigrate the related groups that are referenced. All language and interaction between the writer and the reader is meant as simply friendly banter, as well as to mock the lack of attention span or knowledge of the readers to push them to learn for themselves instead of being mocked constantly.
+>
+>The views and opinions expressed in this Wiki don't necessarily represent or reflect the views and opinions of those who own, maintain and contribute to this project, and are only relevant and/or meaningful in the context they are said as well as to serve the purpose reflected before/above.
+>
+>We are not responsible for the use or misuse of the content of this Wiki by the readers, who should use and read it at their own risk and be aware of the kind of content that may contained here.
