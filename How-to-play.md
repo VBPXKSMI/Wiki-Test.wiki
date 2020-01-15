@@ -1,9 +1,12 @@
 # About
->This page will tell you where and how to starting playing. It **will not** explain how to play in game nor cover any other unrelated topic.
 
-***
+================================================================
 
-After reading that hefty introduction, you may be wondering where the hell the play button is at. Well, luckily for you, this page will spell out that and clear a few things about the different versions of the game along the way.
+This page will tell you where and how to starting playing. It **will not** explain how to play in game nor cover any other unrelated topic.
+
+================================================================
+
+After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
 
 As a summary of what will come, this are the ways to play the game:
 
@@ -136,7 +139,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >
 >3) Load your custom notebook on your phone
 >
->4) put phone in landscape
+>4) Put phone in landscape
 >
 >5) Run the modules
 >
@@ -151,7 +154,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >#### Is there a way to shrink or increase the cell output font size?
 >Yes, [follow this](https://i.ibb.co/x8mnCmQ/increase-the-cell-output-font-size.png).
 >
->Or you can try a new customization feature recently developed [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Customize-the-game-render-in-Colab). A better and easier way customizator is in the works at the moment, so make sure to pay attention to the Beta for when that feature comes out.
+>Or you can try a new and better customization feature recently developed [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Customize-the-game-render-in-Colab). A better and easier way customizator is in the works at the moment, so make sure to pay attention to the Beta for when that feature comes out.
 
 ***
 
