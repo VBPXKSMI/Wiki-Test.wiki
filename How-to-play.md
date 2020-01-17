@@ -166,7 +166,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 ================================================================
 
 ## Local Installs
->So Colab was an online way to play the game, really useful if you have a potato PC, but what if I have a powerful gaming rig? Can I install the game on my computer without depending on Google hardware?
+>#### So Colab was an online way to play the game, really useful if you have a potato PC, but what if I have a powerful gaming rig? Can I install the game on my computer without depending on Google hardware?
 >Yes you can, as long as you met the appropiate requisites there shouldn't be much differences between playing on Colab or locally.
 
 ***
@@ -200,5 +200,5 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >#### So Clover Edition needs less to do the same, where is the catch?
 >There is not catch, to understand where the difference comes from you first need to understand where the main source of the requirements is: that is the AI's brain (AKA the model it uses).
 >
->The base game, and thus thadunge2, uses models that need something called "Tensorflow" installed as the models need that to run, as they were created using it. The main catch of this models created through tensorflow is that they are pretty big (5GB per model), and they require pretty good hardware to run (AKA as the requirements from the base game). These models are also encoded using a 16-bits float mode, instead of the default 32-bits mode of tensorflow, so that is what
+>The base game, and thus thadunge2, use models that need something called "Tensorflow" installed as the models need that to run, as they were created using it. The main catch of this models created through tensorflow is that they are pretty big (5GB per model), and they require pretty good hardware to run (AKA as the requirements from the base game). These models are also encoded using a 16-bits float mode, instead of the default 32-bits mode of tensorflow, so that is what
 
