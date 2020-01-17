@@ -171,8 +171,8 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ***
 
->#### Ok, give to me straight. What are the requred specs?
->First off, take note that different versions of the game **do** have different requisites. And those requisites are just the bare minimum to get the running, lower specs may run the game slower or don't get it running at all, while higher specs will run the game more smothly and faster.
+>#### Ok, give it to me straight. What are the required specs?
+>First off, take note that different versions of the game **do have** different requisites. And those requisites are just the bare minimum to get the game running, lower specs may run it slower or don't get it running at all, while higher specs will run the game more smothly and faster.
 >
 >Requisites:
 >* Base game and thadunge2 modded version
@@ -185,20 +185,28 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 ***
 
 >#### Nice, but what are the differences between the 3?
->The **base game** is basically that, the original untouched game files, it doesn't have barely any extra commands or functionalities. Is good in and of itself, but is very barebones nonetheless.
+>**Base game**: is basically that, the original untouched game files, it doesn't have barely any extra commands or functionalities. Is good in and of itself, but is very barebones nonetheless.
 >
 >To quote what Anons usually say about it:<br>
->**"If you've already tried thadunge2 or Clover Edition, going back to the mormon version is like drinking bland, boring, generic, store brand knockoff cola after tasting Classic Coke."**<br>
->**"Once you get a taste of thadunge2 or Clover Edition you'll never accept an inferior product."**
+>* **"If you've already tried thadunge2 or Clover Edition, going back to the mormon version is like drinking bland, boring, generic, store brand knockoff cola after tasting Classic Coke."**<br>
+>* **"Once you get a taste of thadunge2 or Clover Edition you'll never accept an inferior product."**
 >
->**Thadunge2 modded version**, mods the base game, adding plenty of commands and functionalities, thus making it a better product. Problem with it is that it requires the same requirements as the base game, thus is not very affordable for playing it locally, so most only use it on Colab.
+>**Thadunge2 modded version**: a mod of the base game, adds plenty of commands and functionalities, thus making it a better product. Problem with it is that it requires the same requirements as the base game, thus is not very affordable for playing it locally, so most only use it on Colab.
 >
->**Clover Edition** is another modded version, but instead of only being a mod this one is more of a complete rewrite of the base game, adding many (but currently not all) of thadunge2 commands and functionalities, extra features, vast improvements to the UI (user interface), and its main selling point: halving the requirements needed, thus making it very affordable to play locally if you have a mid tier gaming PC.
+>**Clover Edition**: is another modded version, but instead of only being a mod this one is more of a complete rewrite of the base game, adding many (but currently not all) of thadunge2 commands and functionalities, extra features, vast improvements to the UI (user interface). Its main selling point? Halving the requirements needed, thus making it very affordable to play locally if you have a mid-tier gaming PC.
 
 ***
 
 >#### So Clover Edition needs less to do the same, where is the catch?
->There is not catch, to understand where the difference comes from you first need to understand where the main source of the requirements is: that is the AI's brain (AKA the model it uses).
+>There is no catch, to understand where the difference comes from you first need to understand where the main source of the requirements is: that is the AI's brain (AKA the model it uses).
 >
->The base game, and thus thadunge2, use models that need something called "Tensorflow" installed as the models need that to run, as they were created using it. The main catch of this models created through tensorflow is that they are pretty big (5GB per model), and they require pretty good hardware to run (AKA as the requirements from the base game). These models are also encoded using a 16-bits float mode, instead of the default 32-bits mode of tensorflow, so that is what
+>**Tensorflow**: the base game, and thus also thadunge2, use models that need this installed, as the models need that to run as they were created using it. The main catch of this models created through this is that they are pretty big (5GB per model), and they require pretty good hardware to run (AKA the requirements from the base game). These models are also encoded using a 32-bits float mode, which all in all is unncessary as they bring very little gain for too much processing power.
+>
+>**PyTorch**: this is what Clover Edition uses, models using and created through this are much more efficient in regards to processing power, with very little loss compared to tensorflow. Since creating the models through PyTorch is little difficult, what is usually done is creating the models using tensorflow, and then convert them to PyTorch. These models are encoded using 16-bits float mode, which means that the models require **half** of the usual requirements to run, while having very little loss in terms of mdel quality.
+>
+>This is mainly where the differences come from. Other factors are that Clover Edition uses some word filtering while the models process your inputs that allows the AI to be less repetitive, and prevents the loopings it sometimes falls into.
+
+***
+
+ 
 
