@@ -193,7 +193,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >
 >**Thadunge2 modded version**: a mod of the base game, adds plenty of commands and functionalities, thus making it a better product. Problem with it is that it requires the same requirements as the base game, thus is not very affordable for playing it locally, so most only use it on Colab.
 >
->**Clover Edition**: is another modded version, but instead of only being a mod this one is more of a complete rewrite of the base game, adding many (but currently not all) of thadunge2 commands and functionalities, extra features, vast improvements to the UI (user interface). Its main selling point? Halving the requirements needed, thus making it very affordable to play locally if you have a mid-tier gaming PC.
+>**Clover Edition**: is another modded version, but instead of only being a mod this one is more of a complete rewrite of the base game, adding many (but currently not all) of thadunge2 commands and functionalities, extra features, and neat visuals. And its main selling point? Halving the requirements needed, thus making it very affordable to play locally if you have a mid-tier gaming PC.
 
 ***
 
@@ -208,5 +208,56 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ***
 
- 
+>#### So thadunge2 or Clover Edition?
+>thadunge2 accepts every pull request people send him, so it has more features but it breaks from time to time.
+>
+>Clover has colors, more prompts (scrapped from the [Custom Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index) Wiki pages) and can be run offline with only 8GB of VRAM (half of the one needed to run the base game).
+>
+>As a summary:
+>
+>thadunge2 if on Colab or you want better commands.
+>
+>CloverAnon if you run locally and want more compressed models and 1337 visuals.
 
+***
+
+>#### Ok, so how I go about installing them?
+>Each version requires a different installation method, as they may use different kind of models (like Clover Edition does). There are various ways with which it can be done, be it either doing it manually or authomatically.
+>
+|Base game + thadunge2 | Clover Edition |
+| :---: | :---: |
+| <img width="64" src="https://user-images.githubusercontent.com/58800629/72670565-746d3c80-3a1d-11ea-986f-df290657d2e2.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72282946-8bc2b900-361c-11ea-8b2c-bfd97412a189.png"> |
+| [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) | [GitHub page](https://github.com/cloveranon/Clover-Edition#installation-instructions) |
+| How to install the base game, and how to apply any modded versions to it. Either manually or authomatically. | How to install Clover Edition, with either authomatic installers or doing it manually. |
+
+
+
+
+
+
+
+
+***
+
+>#### Any reason not to use the official version?
+>Yes.
+>
+>Aside from code optimization, in Colab, if you use thadunge2 fork it has extra commands that make the game much better. Most notably "/context" and "/alter".
+>
+>Those allow you to make or edit some text that the AI remembers forever, and to change parts of the AI response to your lasts inputs, respectively.
+>
+>If you run on your own machine, CloverAnon fork has even more code optimizations, and some neat visual upgrades. But it has slightly less commands than thadunge2.
+>
+>Both unofficial forks remove censoring, and the game's function that saves your stories to a Google database (no joke) by default.
+
+
+
+
+***
+
+>#### Why do Anons hate (((HIM)))?
+>As soon as the game got sort of popular (meaning since Day 1) he immediately launched a Patreon and rebuilt his website to beg for money under false pretenses ("it costs $62,000 a month for our servers to run this game!") and made promises he literally can't deliver on. It's obvious he's gone into full grifter mode to scam normalfags and retards into paying him an AI researcher's salary as a college undergrad.
+>
+>It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.
+>
+>Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
