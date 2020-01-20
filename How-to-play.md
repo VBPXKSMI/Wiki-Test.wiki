@@ -79,6 +79,8 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 >With this, you can proceed to play the game by just going there and reading the fairly short guides inside.
 >
+>If you want to use different models other than the default one, go to the page.
+>
 >Now, for the next section...
 
 ***
