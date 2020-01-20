@@ -241,6 +241,19 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >
 >With that, the sections covering Anon's modded versions are concluded. Let's go to the final one, i.e. the one dealing with the official versions.
 
+
+
+| Warning |
+| :---: |
+| You **cannot** use tensorflow models with Clover Edition or (inversely) PyTorch models with the base game and thadunge2, as the engines aren't build around them respectively. If you try to do so, it will inmediatly throw you an error and it won't work. |
+| You **have** to use the corresponding models depending on the game version you use. Which means that to use models that use tensorflow in Clover Edition you have to either:<br> **Grab the model** already converted to PyTorch by other Anons, like the ones [here](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).<br> **Convert the tensorflow model to PyTorch** by using the tool designed for that [here](https://github.com/cloveranon/Clover-Edition#converting-tensorflow-model-to-pytorch). |
+
+| How to use the models |
+| :---: |
+| To use different models other than the default vanilla one (be it either in its tensorflow or PyTorch form): 1) Download your desired model. 2) Go to \"game folder"\generator\gpt2\models\ and place your new model's folder there. 3) Select the model you want to use when starting the game. |
+| In Colab the process is similar but instead of the game folder being in your PC, it is instead inside your Google Drive account. Just search the model's folder like above and do the same, i.e. placing your desired model's folder there. |
+| Also take into account that depending on the complexity/quality of the model in question it will take higher/lower specs to run it offline (a 774M model requires half of the processing power of a 1558M one, etc.), the other playing factor being whether it is build around tensorflow or PyTorch. This shouldn't affect you if you are playing on Colab |
+
 ================================================================
 
 
