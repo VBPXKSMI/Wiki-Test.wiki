@@ -2,22 +2,22 @@
 
 ================================================================
 
-This page will tell you where and how to starting playing. It **will not** explain how to play in game nor cover any other unrelated topic.
+This page will tell you where and how to start playing. It **will not** explain how to play in game nor cover any other unrelated topic.
 
 ================================================================
 
 After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
 
-As a summary of what will come (as well as quick links to the main sections on this page), this are the ways to play the game:
+Short summary, **click on the links if you just want go ahead and play**:
 
 * [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* [Local PC installation]()
+* [Offline PC installations]()
   * Base game and thadunge2 modded version
   * Clover Edition
-* Official versions (from the original author)
+* [Official versions]() (from the original author)
   * Website
   * Android and IOS ports
 
@@ -238,25 +238,6 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72670565-746d3c80-3a1d-11ea-986f-df290657d2e2.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72672110-33345700-3a34-11ea-99ab-9234891f6e5f.png"> |
 | [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) | [GitHub page](https://github.com/cloveranon/Clover-Edition#installation-instructions) |
 | How to install the base game, and how to apply any modded versions to it. Either manually or with authomatic installers. | How to install Clover Edition. Either manually or with authomatic installers. |
->
->**Do note** that you **cannot** use tensorflow models with Clover Edition or (inversely) PyTorch models with the base game, as the engines aren't build around them respectively. If you try to do so, it will inmediatly throw you an error and it won't work. 
->
->You **have** to use the corresponding models depending on the game version you use. Which means that to use models that use tensorflow in Clover Edition you have to either:
->* Grab the model already converted to PyTorch by some Anon, like the ones [here](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).
->* Convert the tensorflow model to PyTorch by using the tool designed for that [here](https://github.com/cloveranon/Clover-Edition#converting-tensorflow-model-to-pytorch).
-
-***
-
->#### Nice, thank you very much. Anything else I should need to know?
->Yes, just one thing.
->
->If you want to use different models to the default vanilla one (be it either in its tensorflow or PyTorch form), you have to place them in one of the game's folders.
->
->You need to go to your game's folder then \generator\gpt2\models\ and place your new model's folder there, then you can select it when starting the game.
->
->In Colab the process is similar but instead of the game's folder being in your PC, it is instead inside your Google Drive account. Just search the model's folder like above and do the same, i.e. placing your desired model's folder there.
->
->Also take into account that depending on the complexity/quality of the model in question it will take higher/lower specs to run it (a 774M model requires half of the processing power of a 1558M one, etc.), the other playing factor being whether it is build around tensorflow or PyTorch.
 >
 >With that, the sections covering Anon's modded versions are concluded. Let's go to the final one, i.e. the one dealing with the official versions.
 
