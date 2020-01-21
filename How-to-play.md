@@ -21,7 +21,7 @@ Short summary (**click on the links if you just want to go ahead and play**):
   * Website
   * Android and IOS ports
 
-<a href="#Colab">
+<a href="#Colab">A</a>
 
 ================================================================
 
