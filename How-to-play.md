@@ -318,7 +318,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 ***
 
 >#### No more talking about him, got it. So, where are the official versions?
->Here they are, **do note** that they are all fundamentally the same across platforms, and use the same default model as the Anons versions.
+>Here they are, **do note** that they all are fundamentally the same across platforms, and they all use the same default model as the Anons versions.
 
 | Official Website | Android + IOS ports |
 | :---: | :---: |
