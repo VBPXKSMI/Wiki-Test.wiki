@@ -326,4 +326,6 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 | [Website](https://play.aidungeon.io/) | [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(((HIS)))-ANDROID-APK-plus-IOS-versions) |
 | Direct and simple, just click and play. | The android and IOS ports of the game to play on mobile. |
 >
->With this, this page is finished, you now know where and how to play. Next section will explain how to play in-game, i.e. how the commands function.
+>With this the page is finished, now you know where and how to play the game.
+>
+>Next section will detail how to play in-game, i.e. what are and how the commands function.
