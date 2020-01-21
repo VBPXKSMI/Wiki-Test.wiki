@@ -10,7 +10,7 @@ After reading that hefty introduction in the previous sections, you may be wonde
 
 Short summary (**click on the links if you just want to go ahead and play**):
 
-* <a href="#1">Colab</a>
+* [Colab](#1)
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
