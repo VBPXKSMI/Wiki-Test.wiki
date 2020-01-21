@@ -14,7 +14,7 @@ Short summary (**click on the links if you just want go ahead and play**):
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* [Offline PC installations]()
+* [Offline PC installations](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#ok-so-how-i-go-about-installing-them)
   * Base game and thadunge2 modded version
   * Clover Edition
 * [Official versions]() (from the original author)
@@ -247,23 +247,69 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ================================================================
 
-
-
-
-
+##Official versions
+>#### Official version? I thought all the above was official...
+>Then you were wrong, what was discussed so far pertained only to 4chan Anons modded versions.
+>
+>The official ones differ greatly, although not in a possitive way.
 
 ***
 
->#### Any reason not to use the official version?
->Yes.
+>#### Ok, and what are those differences?
+>Aside from what was discussed above (particularly [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#so-colab-was-an-online-way-to-play-the-game-really-useful-if-you-have-a-potato-pc-but-what-if-i-have-a-powerful-gaming-rig-can-i-install-the-game-on-my-computer-without-depending-on-google-hardware-any-benefits-from-doing-so)) there are other differences.
 >
->Aside from code optimization, in Colab, if you use thadunge2 fork it has extra commands that make the game much better. Most notably "/context" and "/alter".
+>The negative ones:
+>* All official versions upload your stories to either a public bucket in Google Cloud (no joke), or go directly to the mormon servers. While **all Anons versions** have upload to the cloud off by default, nor recollect any kind of info.
+>* All official versions require you to provide an email to play (Colab too requires an email, in the form of a Google Drive account, but you are probably safer with Google than providing an email to a third party).
+>* All official versions are free to use, but have a separate patreon wall, and nobody knows if or when it will be mandatory to play. While **all Anons versions** are free to use and Open Source, and will continue to be so.
+>* All official versions are severily behind Anons versions, both contents, code and visual wise.
+>* All official versions are prone to be censored, the author **confirmed** he has plans to tackle "problematic words and content". While **all Anons versions** have "/censor" off by default, while there is no kind of restriction to the kind of content the models handle.
 >
->Those allow you to make or edit some text that the AI remembers forever, and to change parts of the AI response to your lasts inputs, respectively.
+>The possitive ones:
+>* As the author has more resources (thanks to his patreon bucks), he is able to maintain his own private server (rented to a third party). This means he doesn't have to rely on Colab and its Google hardware (no disconnect bug), nor in the user's hardware as he can provide the hardware himself. Even then, sometimes even his servers get overloaded so it isn't exactly fail proof.
+>* Availability, as you can play them with very few effort through the website or the mobile ports.
 >
->If you run on your own machine, CloverAnon fork has even more code optimizations, and some neat visual upgrades. But it has slightly less commands than thadunge2.
+>This all means that the official versions offer easiness of use for the players, although at the cost of game quality and very serious attempts to reduce freedom of the players(which includes both content, and free availability).
 >
->Both unofficial forks remove censoring, and the game's function that saves your stories to a Google database (no joke) by default.
+>Nevertheless, we offer you the choice to play them if you wish so for whatever reason.
+
+***
+
+>#### Seems that it has some flaws. By the way, I keep seeing references to a mormon or something, what's up with that?
+>Good catch, if you have been reading from the beggining of the table of contents, this is the first time a reference to ((HIM)) is made.
+>
+>And all those references correspond to the original author's different nicknames.
+
+***
+
+>#### What? Explain more in detail.
+>The author earned himself several nicknames since the very first day the game was launched, mostly through how awful and idiotic his actions were. Thus, Anons made some nice nicknames to refer to him and his official versions, and have been calling out his bullshit since day 1.
+
+***
+
+>#### Sounds a little biased don't you think? Why do you hate him so much?
+>Nobody hates him personally, just the way that he has managed everything since launch.
+>
+>A logical/unbiased explanation of the events, as well as how Anons viewed them developing, goes as follows:
+>
+>* As soon as the game got sort of popular (meaning since Day 1) he immediately launched a Patreon and rebuilt his website to beg for money under false pretenses ("it costs $62,000 a month for our servers to run this game!") and made promises he literally can't deliver on. It's obvious he's gone into full grifter mode to scam normalfags and retards into paying him an AI researcher's salary as a college undergrad.<br>
+>It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.<br>
+>Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
+
+
+||||||
+|:-:|:-:|:-:|:-:|:-:|
+|**He's not as intelligent as he lets on; he...**|++|**He begs for money on Patreon...**|++|**He is vying for full community control,<br>as evidenced by his attempt to<br>shut down this Colab...**|
+|...relies on a (free) third-party library for the AI;<br>his own code could be written by any programming student|++|...and makes promises to his backers while lacking<br>essential knowledge on what he's even doing:|++|...by citing breach of copyright over a logo, despite not<br>being a member of the associated Copyright Licensing Office|
+|[Exhibit A](https://github.com/openai/gpt-2): OpenAI's GPT-2 framework|++|He knows nothing on how to transfer<br>data and relied on us...<br>[Exhibit A](https://web.archive.org/web/20191223063209/https:/twitter.com/nickwalton00/status/1203843111287316485): Tweet from shortly after<br>the project's surge of popularity|++|_BETA TEXT: exhibit(s) needed_|
+|...used university resources to get the project off the ground|++|...while misrepresenting the ongoing costs:<br>The AI model is distributed by torrent,<br>**which incurs no hosting costs**<br>[Exhibit A](https://github.com/AIDungeon/AIDungeon/blob/master/download_model.sh) & [Exhibit B](https://github.com/nickwalton/AIDungeon/blob/master/download_model.sh): The download script on Walton's repos|++|...and did not even try to hide he was motivated by<br>wanting to remove content he deemed offensive|
+|_BETA TEXT: exhibit(s) needed_|++|He **does** pay for Amazon Web Services for the phone apps<br>(that he may not have even developed himself), but he could<br>very easily just use Colab **in the same way it was originally done**<br>_BETA TEXT: exhibit(s) needed_|++|[Exhibit A](https://web.archive.org/web/20191228070753/https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/issues/140): C&D via Repo Issue|
+|...screwed up the formating of the AI's training data<br>(causes most of the erroneous AI responses)|++|...and barely even works on the game:<br>He works almost exclusively on his .ipynb and profits<br>off those who develop and fix his game for him<br>[Exhibit A](https://github.com/AIDungeon/AIDungeon/commits/master): History of AIDungeon 2's GitHub|++|...which makes him a hypocrite, due to his<br>own distribution of offensive content|
+|_BETA TEXT: exhibit(s) needed_|++|-|++|[Exhibit A](https://i.ibb.co/FHbwvYw/1576830623440.png), [Exhibit B](https://i.ibb.co/MCf0kgp/1576831691518.png), [Exhibit C](https://i.ibb.co/rpGyzvQ/1576831799954.png):<br>Datasets he used for the AI model|
+|...chose AI training datasets that are not useful to storytelling|++|-|++|-|
+|_BETA TEXT: exhibit(s) needed_|++|-|++|-|
+
+
 
 
 
@@ -271,8 +317,4 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 ***
 
 >#### Why do Anons hate (((HIM)))?
->As soon as the game got sort of popular (meaning since Day 1) he immediately launched a Patreon and rebuilt his website to beg for money under false pretenses ("it costs $62,000 a month for our servers to run this game!") and made promises he literally can't deliver on. It's obvious he's gone into full grifter mode to scam normalfags and retards into paying him an AI researcher's salary as a college undergrad.
 >
->It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.
->
->Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
