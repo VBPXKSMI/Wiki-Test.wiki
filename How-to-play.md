@@ -10,7 +10,7 @@ After reading that hefty introduction in the previous sections, you may be wonde
 
 Short summary (**click on the links if you just want to go ahead and play**):
 
-* [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
+* <a href="#1">Colab</a>
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
