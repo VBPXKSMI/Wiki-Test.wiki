@@ -21,6 +21,8 @@ Short summary (**click on the links if you just want to go ahead and play**):
   * Website
   * Android and IOS ports
 
+<a href="#Colab">
+
 ================================================================
 
 It's recommended to **read the entire page**, to have a clear understanding of the main core issue of any game, i.e. how to start playing it first.
@@ -70,6 +72,8 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >#### Very well, but enough of info, I want links and I want them now.
 >Patience is a virtue that you don't seem to have but here they will be covered.<br> 
 >Take note that they are all hosted in this repository (if you didn't noticed it before, this repository contains more than just the Wiki):
+
+<a id="Colab" />
 
 | Up to date Colab | Beta Colab | Old Colab |
 | :---: | :---: | :---: |
