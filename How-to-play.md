@@ -21,7 +21,7 @@ Short summary (**click on the links if you just want to go ahead and play**):
   * Website
   * Android and IOS ports
 
-<a href="#Colab">go to top</a>
+<a href="#1">go to top</a>
 
 ================================================================
 
@@ -73,7 +73,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >Patience is a virtue that you don't seem to have but here they will be covered.<br> 
 >Take note that they are all hosted in this repository (if you didn't noticed it before, this repository contains more than just the Wiki):
 
-<a id="Colab" />
+<a id="1" />
 
 | Up to date Colab | Beta Colab | Old Colab |
 | :---: | :---: | :---: |
