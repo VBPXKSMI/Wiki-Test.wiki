@@ -8,7 +8,7 @@ This page will tell you where and how to start playing. It **will not** explain 
 
 After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
 
-Short summary (**click on the links if you just want go ahead and play**):
+Short summary (**click on the links if you just want to go ahead and play**):
 
 * [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
   * Latest up-to-date version
@@ -278,7 +278,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >#### Seems that it has some flaws. By the way, I keep seeing references to a mormon or something, what's up with that?
 >Good catch, if you have been reading from the beggining of the table of contents, this is the first time a reference to ((HIM)) is made.
 >
->And all those references correspond to the original author's different nicknames.
+>And all those references correspond to the original author's (Nick Walton) different nicknames.
 
 ***
 
@@ -288,33 +288,42 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 ***
 
 >#### Sounds a little biased don't you think? Why do you hate him so much?
->Nobody hates him personally, just the way that he has managed everything since launch.
+>Nobody hates him personally, just how he has managed everything since the beggining.
 >
->A logical/unbiased explanation of the events, as well as how Anons viewed them developing, goes as follows:
+>A logical/unbiased/chronological explanation of the events (as seen by Anons) goes as follows:
 >
 >* As soon as the game got sort of popular (meaning since Day 1) he immediately launched a Patreon and rebuilt his website to beg for money under false pretenses ("it costs $62,000 a month for our servers to run this game!") and made promises he literally can't deliver on. It's obvious he's gone into full grifter mode to scam normalfags and retards into paying him an AI researcher's salary as a college undergrad.<br>
 >It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.<br>
 >Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
-
-
-||||||
-|:-:|:-:|:-:|:-:|:-:|
-|**He's not as intelligent as he lets on; he...**|++|**He begs for money on Patreon...**|++|**He is vying for full community control,<br>as evidenced by his attempt to<br>shut down this Colab...**|
-|...relies on a (free) third-party library for the AI;<br>his own code could be written by any programming student|++|...and makes promises to his backers while lacking<br>essential knowledge on what he's even doing:|++|...by citing breach of copyright over a logo, despite not<br>being a member of the associated Copyright Licensing Office|
-|[Exhibit A](https://github.com/openai/gpt-2): OpenAI's GPT-2 framework|++|He knows nothing on how to transfer<br>data and relied on us...<br>[Exhibit A](https://web.archive.org/web/20191223063209/https:/twitter.com/nickwalton00/status/1203843111287316485): Tweet from shortly after<br>the project's surge of popularity|++|_BETA TEXT: exhibit(s) needed_|
-|...used university resources to get the project off the ground|++|...while misrepresenting the ongoing costs:<br>The AI model is distributed by torrent,<br>**which incurs no hosting costs**<br>[Exhibit A](https://github.com/AIDungeon/AIDungeon/blob/master/download_model.sh) & [Exhibit B](https://github.com/nickwalton/AIDungeon/blob/master/download_model.sh): The download script on Walton's repos|++|...and did not even try to hide he was motivated by<br>wanting to remove content he deemed offensive|
-|_BETA TEXT: exhibit(s) needed_|++|He **does** pay for Amazon Web Services for the phone apps<br>(that he may not have even developed himself), but he could<br>very easily just use Colab **in the same way it was originally done**<br>_BETA TEXT: exhibit(s) needed_|++|[Exhibit A](https://web.archive.org/web/20191228070753/https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/issues/140): C&D via Repo Issue|
-|...screwed up the formating of the AI's training data<br>(causes most of the erroneous AI responses)|++|...and barely even works on the game:<br>He works almost exclusively on his .ipynb and profits<br>off those who develop and fix his game for him<br>[Exhibit A](https://github.com/AIDungeon/AIDungeon/commits/master): History of AIDungeon 2's GitHub|++|...which makes him a hypocrite, due to his<br>own distribution of offensive content|
-|_BETA TEXT: exhibit(s) needed_|++|-|++|[Exhibit A](https://i.ibb.co/FHbwvYw/1576830623440.png), [Exhibit B](https://i.ibb.co/MCf0kgp/1576831691518.png), [Exhibit C](https://i.ibb.co/rpGyzvQ/1576831799954.png):<br>Datasets he used for the AI model|
-|...chose AI training datasets that are not useful to storytelling|++|-|++|-|
-|_BETA TEXT: exhibit(s) needed_|++|-|++|-|
-
-
-
-
-
+>
+>Even after all that, his versions are still provided here even if there is no obligation to do so, and everyone reconigze his due credit for being the first to show the unexplored potential this kind of technology has for the videogame industry.
 
 ***
 
->#### Why do Anons hate (((HIM)))?
+>#### Seems that greed got the better part of him. Anything else I should need to know about him?
+>You may see him been refered by different nicknames, both in the Wiki pages as well as in the threads.
 >
+>Most common nicknames are:
+>* The mormon (most common one, is due to him being a mormon, as well as attending a mormon university in Utah)
+>* ((HIM)) (common one, short version of the above)
+>* mormon-jew (self explanatory)
+>* The grifter
+>* Conman
+>* Scammer
+>* Todd v2.0
+>* Yanderdev v2.0
+>
+>But enough talking about him, nobody cares what he does since a long time ago.
+
+***
+
+>#### No more talking about him, got it. So, where are the official versions?
+>Here they are, **do note** that they are all fundamentally the same across platforms, and use the same default model as the Anons versions.
+
+| Official Website | Android + IOS ports |
+| :---: | :---: |
+| <img width="64" src="https://user-images.githubusercontent.com/58800629/72772839-e42d2400-3be3-11ea-805e-3cc1bd0cf435.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72771881-0f624400-3be1-11ea-9765-50926ec1200b.png"> <img width="64" src="https://user-images.githubusercontent.com/58800629/72771887-138e6180-3be1-11ea-9c38-3dcaaf45dc3f.png"> |
+| [Website](https://play.aidungeon.io/) | [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(((HIS)))-ANDROID-APK-plus-IOS-versions) |
+| Direct and simple, just click and play. | The android and IOS ports of the game to play on mobile. |
+>
+>With this, this page is finished, you now know where and how to play. Next section will explain how to play in-game, i.e. how the commands function.
