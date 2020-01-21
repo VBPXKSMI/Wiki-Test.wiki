@@ -21,8 +21,6 @@ Short summary (**click on the links if you just want to go ahead and play**):
   * Website
   * Android and IOS ports
 
-<a href="#1">go to top</a>
-
 ================================================================
 
 It's recommended to **read the entire page**, to have a clear understanding of the main core issue of any game, i.e. how to start playing it first.
