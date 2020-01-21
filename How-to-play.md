@@ -17,7 +17,7 @@ Short summary (**click on the links if you just want to go ahead and play**):
 * [Offline PC installations](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#ok-so-how-i-go-about-installing-them)
   * Base game and thadunge2 modded version
   * Clover Edition
-* [Official versions]() (from the original author)
+* [Official versions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#no-more-talking-about-him-got-it-so-where-are-the-official-versions) (from the original author)
   * Website
   * Android and IOS ports
 
@@ -76,8 +76,9 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467910-ba769600-37ba-11ea-8dfb-af80142d6fc3.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467894-b0549780-37ba-11ea-9846-a6784470ed8f.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72468024-fe699b00-37ba-11ea-9bd1-e2fc34e0d914.png"> |
 | [Latest](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb) | [Beta](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/beta/Open_CYOAI_BETA.ipynb) | [Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb) |
 | This is the Colab in the master branch, meaning is the one that is intended to be played by most, as it has gone out of Beta development, thus being polished and as bug free as possible. Is fairly easy to use as it is pretty straightfoward to get it running. Some Anons report having disconnects sometimes while using it, but otherwise it is pretty stable. | This is the Colab in the Beta branch, meaning bugs are to be expected as what is done here is mostly experimental and awaiting for feedback and tests before going into the master branch (which could take a while). This also means that, if you used it, you would have access to the new features before everyone else, while also providing the much needed feedback and helping the project in the process. So feel free to use it at your leisure and don't forget to give your feedback in the threads. | This is an old version of the Colab that is supposed to be used only when you encounter the disconnect bug too usually, as apparently it is more "stable" as reported by some Anons, but this might just be confirmation bias / placebo effect, so judge by yourself. Do note that it requires a few more steps to get it running (nothing too difficult really) but the main problem with it is that it's not getting updated actively anymore, so bugs may be encountered and new features may not be included on it. Otherwise it can be used with no problems. |
->
->If you want to use different models other than the default one, go to the [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets) page.
+
+| If you want to use different models other than the default one, go to the [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets) page. |
+| :---: |
 >
 >With this, you can proceed to play the game by just going there and reading the fairly short guides inside.
 >
@@ -240,18 +241,18 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72670565-746d3c80-3a1d-11ea-986f-df290657d2e2.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72672110-33345700-3a34-11ea-99ab-9234891f6e5f.png"> |
 | [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) | [GitHub page](https://github.com/cloveranon/Clover-Edition#installation-instructions) |
 | How to install the base game, and how to apply any modded versions to it. Either manually or with authomatic installers. | How to install Clover Edition. Either manually or with authomatic installers. |
->
->If you want to use different models other than the default one, go to the [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets) page.
->
+
+| If you want to use different models other than the default one, go to the [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets) page. |
+| :---: |
 >With that, the sections covering Anon's modded versions are concluded. Let's go to the final one, i.e. the one dealing with the official versions.
 
 ================================================================
 
-##Official versions
->#### Official version? I thought all the above was official...
+## Official versions
+>#### Official version? I thought all of the above was official...
 >Then you were wrong, what was discussed so far pertained only to 4chan Anons modded versions.
 >
->The official ones differ greatly, although not in a possitive way.
+>The official ones differ greatly, although not exactly in a possitive way.
 
 ***
 
@@ -287,7 +288,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ***
 
->#### Sounds a little biased don't you think? Why do you hate him so much?
+>#### Sounds a little biased, don't you think? Why do you hate him so much?
 >Nobody hates him personally, just how he has managed everything since the beggining.
 >
 >A logical/unbiased/chronological explanation of the events (as seen by Anons) goes as follows:
@@ -296,7 +297,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.<br>
 >Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
 >
->Even after all that, his versions are still provided here even if there is no obligation to do so, and everyone reconigze his due credit for being the first to show the unexplored potential this kind of technology has for the videogame industry.
+>Even after all that, his versions are still provided here, even if there is no obligation to do so, and everyone reconigzes his due credit for being the first one to show the unexplored potential this kind of technology has for the videogame industry.
 
 ***
 
@@ -328,4 +329,4 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >
 >With this the page is finished, now you know where and how to play the game.
 >
->Next section will detail how to play in-game, i.e. what are and how the commands function.
+>Next page will detail how to play in game, i.e. what are and how the commands function.
