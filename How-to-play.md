@@ -72,6 +72,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >Take note that they are all hosted in this repository (if you didn't noticed it before, this repository contains more than just the Wiki):
 
 <a id="1" />
+
 | Up to date Colab | Beta Colab | Old Colab |
 | :---: | :---: | :---: |
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467910-ba769600-37ba-11ea-8dfb-af80142d6fc3.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467894-b0549780-37ba-11ea-9846-a6784470ed8f.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72468024-fe699b00-37ba-11ea-9bd1-e2fc34e0d914.png"> |
@@ -238,6 +239,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >There are 2 ways in which it can be done, either installing the dependecies manually or doing so with authomatic installers, both ways work and are the same.
 
 <a id="2" />
+
 |Base game + thadunge2 | Clover Edition |
 | :---: | :---: |
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72670565-746d3c80-3a1d-11ea-986f-df290657d2e2.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72672110-33345700-3a34-11ea-99ab-9234891f6e5f.png"> |
@@ -324,6 +326,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >Here they are, **do note** that they all are fundamentally the same across platforms, and they all use the same default model as the Anons versions.
 
 <a id="3" />
+
 | Official Website | Android + IOS ports |
 | :---: | :---: |
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72772839-e42d2400-3be3-11ea-805e-3cc1bd0cf435.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72771881-0f624400-3be1-11ea-9765-50926ec1200b.png"> <img width="64" src="https://user-images.githubusercontent.com/58800629/72771887-138e6180-3be1-11ea-9c38-3dcaaf45dc3f.png"> |
